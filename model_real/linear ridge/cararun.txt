@@ -1,0 +1,4 @@
+Untuk Menjalankan Program Model optimasi formula granola ini, silakan ketik di terminal :
+python model.py
+
+Hasil akan ditampilkan di terminal

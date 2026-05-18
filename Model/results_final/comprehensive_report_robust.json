@@ -1,0 +1,52 @@
+{
+  "best_parameters": {
+    "bake_temp_C": 144.4450513678613,
+    "fermentation_time_h": 58.561753754211566,
+    "sweetener_ratio_honey_to_sugar": 1.461721449327946,
+    "sweetener_ratio_formatted": "1.5:1",
+    "pred_bioavailability_pct": 76.0882882962454,
+    "pred_sens_overall": 3.894824486753982
+  },
+  "cross_validation_metrics": [
+    {
+      "target": "bioavailability_pct",
+      "MAE": 8.220718315422424,
+      "R2": 0.7505986271142064,
+      "y_true_min": 30.0,
+      "y_true_max": 92.0,
+      "n_samples": 15
+    },
+    {
+      "target": "sens_overall",
+      "MAE": 0.23745107367616428,
+      "R2": 0.4491315322136423,
+      "y_true_min": 2.8,
+      "y_true_max": 4.5,
+      "n_samples": 15
+    }
+  ],
+  "process_bounds": [
+    {
+      "name": "bake_temp_C",
+      "min": 130.0,
+      "max": 150.0
+    },
+    {
+      "name": "fermentation_time_h",
+      "min": 24.0,
+      "max": 72.0
+    },
+    {
+      "name": "sweetener_ratio_honey_to_sugar",
+      "min": 0.5,
+      "max": 2.0
+    }
+  ],
+  "model_info": {
+    "type": "Robust Model with Simplified Features",
+    "features_used": 5,
+    "sensory_features_used": 3,
+    "validation": "Leave-One-Out Cross Validation"
+  },
+  "notes": "Simplified robust model focusing on key features and proper ratio formatting."
+}

@@ -1,0 +1,46 @@
+{
+  "best_parameters": {
+    "bake_temp_C": 146.1361805382871,
+    "fermentation_time_h": 59.59839966388344,
+    "sweetener_ratio_honey_to_sugar": 1.1482101403036435,
+    "sweetener_ratio_formatted": "1.1:1",
+    "pred_bioavailability_pct": 88.94798321176341,
+    "pred_sens_overall": 4.5
+  },
+  "cross_validation_metrics": [
+    {
+      "target": "bioavailability_pct",
+      "MAE": 6.96287542392638,
+      "R2": 0.8186017546621475,
+      "y_true_min": 30.0,
+      "y_true_max": 92.0,
+      "n_samples": 15,
+      "mae_relative_percent": 11.230444232139321
+    },
+    {
+      "target": "sens_overall",
+      "MAE": 0.2126459500406546,
+      "R2": 0.6537045486669237,
+      "y_true_min": 2.8,
+      "y_true_max": 4.5,
+      "n_samples": 15,
+      "mae_relative_percent": 12.508585296509093
+    }
+  ],
+  "model_info": {
+    "type": "Optimized Linear Models with Feature Selection",
+    "best_bio_model": "elasticnet",
+    "best_sens_model": "ridge",
+    "best_bio_k": 8,
+    "best_sens_k": 6,
+    "features_used": 12,
+    "validation": "Leave-One-Out Cross Validation",
+    "approach": "Model selection from Ridge, BayesianRidge, ElasticNet with feature selection"
+  },
+  "key_improvements": [
+    "Feature selection to reduce overfitting",
+    "Increased regularization",
+    "Tighter constraints on predictions",
+    "Penalty for extreme parameters in optimization"
+  ]
+}

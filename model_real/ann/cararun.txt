@@ -1,0 +1,4 @@
+Untuk Menjalankan Program Ini silakan copy script ini di terminal : 
+python ann.py --bio "Data Riil Penelitian Granola Lokal - Fisikokimia & Bioavailabilitas.csv" --sens "Data Riil Penelitian Granola Lokal - Sensori RATA.csv" --outdir outputs_balanced
+
+Hasil akan ditampilkan pada folder outputs_balancedann.py

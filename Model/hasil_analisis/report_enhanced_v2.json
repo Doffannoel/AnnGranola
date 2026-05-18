@@ -1,0 +1,40 @@
+{
+  "best_parameters": {
+    "bake_temp_C": 149.89606407753695,
+    "fermentation_time_h": 55.67434729152909,
+    "sweetener_ratio_honey_to_sugar": 1.1591576842195144,
+    "sweetener_ratio_formatted": "1.2:1",
+    "pred_bioavailability_pct": 95,
+    "pred_sens_overall": 4.8
+  },
+  "cross_validation_metrics": [
+    {
+      "target": "Bioavailability",
+      "MAE": 9.174410623124032,
+      "R2_global": 0.6645962904963529,
+      "R2_traditional": 0.6645962904963529,
+      "mae_relative_percent": 14.79743648890973
+    },
+    {
+      "target": "Sensory Overall",
+      "MAE": 0.2211760883731252,
+      "R2_global": 0.6318547270989284,
+      "R2_traditional": 0.6318547270989284,
+      "mae_relative_percent": 13.0103581395956
+    }
+  ],
+  "model_info": {
+    "version": "Enhanced V2",
+    "improvements": [
+      "Added color features (L*, a*, b*) for sensory model",
+      "Enhanced polynomial features (squared terms)",
+      "More interaction terms (3-way, moisture, pH, texture)",
+      "Derived color features (chroma, hue, browning index)",
+      "Separate feature sets for bio vs sensory models",
+      "Increased CV folds (3 -> 5) for better hyperparameter tuning",
+      "More l1_ratio and alpha values tested"
+    ],
+    "bio_features_count": 24,
+    "sens_features_count": 32
+  }
+}

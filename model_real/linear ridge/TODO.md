@@ -1,0 +1,4 @@
+- [ ] Translate Indonesian text to English in bioavailability plotting section (titles, labels, colorbars, summary text)
+- [ ] Translate Indonesian text to English in sensory preference plotting section (titles, labels, colorbars, summary text)
+- [ ] Run the script to regenerate images with English labels
+- [ ] Verify the images have English text only
